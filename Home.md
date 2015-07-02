@@ -12,4 +12,5 @@ Here you can find all the important information about the project as well a summ
 
 This timeline highlights major development events that cannot be expressed simply through the repository's change history.
 
-- 02-07-2015 19:00-20:00 UTC : Rebase master to all sub branches. Please do not make any changes during this period and make sure to grab the latest version once this is done.
+- 02-07-2015
+ - 19:00-20:00 UTC : Rebase master to all sub branches. Please do not make any changes during this period and make sure to grab the latest version once this is done.
